@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    :root {
+      --bg-page: #F4F5FB;
+      --bg-card: #FFFFFF;
+      --bg-header: #FFFFFF;
+      --bg-input: #F4F5FB;
+      --bg-soft: #F8F9FD;
+      --text-main: #1E293B;
+      --text-muted: #64748B;
+      --border-color: #EEF0F8;
+      --sidebar-bg: #141936;
+    }
+    html.dark {
+      --bg-page: #0B1020;
+      --bg-card: #131A2E;
+      --bg-header: #131A2E;
+      --bg-input: #1E2844;
+      --bg-soft: #18213A;
+      --text-main: #F1F5F9;
+      --text-muted: #94A3B8;
+      --border-color: #263252;
+      --sidebar-bg: #080C18;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .sidebar { background-color: var(--sidebar-bg); }
+    .app-header { background-color: var(--bg-header); border-color: var(--border-color); }
+    .nav-item.active {
+      background-color: #6C63FF;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(108, 99, 255, 0.35);
+    }
+    .pastel-purple { background-color: #EAE7FE; color: #5B4CE6; }
+    .pastel-blue { background-color: #DFF2FE; color: #0284C7; }
+    .pastel-green { background-color: #DCFCE7; color: #16A34A; }
+    .pastel-orange { background-color: #FEF3C7; color: #D97706; }
+    html.dark .pastel-purple { background-color: rgba(108, 99, 255, 0.18); color: #A59EFF; }
+    html.dark .pastel-blue { background-color: rgba(2, 132, 199, 0.2); color: #7DD3FC; }
+    html.dark .pastel-green { background-color: rgba(22, 163, 74, 0.2); color: #86EFAC; }
+    html.dark .pastel-orange { background-color: rgba(217, 119, 6, 0.2); color: #FCD34D; }
+
+    .card {
+      background: var(--bg-card);
+      border-radius: 16px;
+      box-shadow: 0 2px 10px rgba(20, 25, 54, 0.05);
+      border: 1px solid var(--border-color);
+    }
+    .input-field {
+      background-color: var(--bg-input);
+      color: var(--text-main);
+      border: 1px solid var(--border-color);
+    }
+    .calendar-day {
+      aspect-ratio: 1 / 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+    .calendar-day.checked { background-color: #22C55E; color: white; }
+    .calendar-day.today { border: 2px solid #6C63FF; }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #64748B; border-radius: 10px; }
